@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://denisulkotattoo.com/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://denisulkotattoo.com/process.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://denisulkotattoo.com/story.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Guides Index (EN & ES) -->
+  <url>
+    <loc>https://denisulkotattoo.com/guides/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://denisulkotattoo.com/guides/" />
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://denisulkotattoo.com/guides/es/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://denisulkotattoo.com/guides/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://denisulkotattoo.com/guides/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://denisulkotattoo.com/guides/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://denisulkotattoo.com/guides/" />
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://denisulkotattoo.com/guides/es/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://denisulkotattoo.com/guides/es/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://denisulkotattoo.com/guides/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Guide 1: Tattoo Hygiene in Costa Rica -->
+  <url>
+    <loc>https://denisulkotattoo.com/guides/tattoo-hygiene-costa-rica/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://denisulkotattoo.com/guides/tattoo-hygiene-costa-rica/" />
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://denisulkotattoo.com/guides/es/tattoo-hygiene-costa-rica/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://denisulkotattoo.com/guides/es/tattoo-hygiene-costa-rica/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://denisulkotattoo.com/guides/tattoo-hygiene-costa-rica/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://denisulkotattoo.com/guides/es/tattoo-hygiene-costa-rica/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://denisulkotattoo.com/guides/tattoo-hygiene-costa-rica/" />
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://denisulkotattoo.com/guides/es/tattoo-hygiene-costa-rica/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://denisulkotattoo.com/guides/es/tattoo-hygiene-costa-rica/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://denisulkotattoo.com/guides/tattoo-hygiene-costa-rica/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Guide 2: Black & Grey Realism in San Jose & Santa Ana -->
+  <url>
+    <loc>https://denisulkotattoo.com/guides/black-and-grey-realism-san-jose-santa-ana/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://denisulkotattoo.com/guides/black-and-grey-realism-san-jose-santa-ana/" />
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://denisulkotattoo.com/guides/es/black-and-grey-realism-san-jose-santa-ana/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://denisulkotattoo.com/guides/es/black-and-grey-realism-san-jose-santa-ana/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://denisulkotattoo.com/guides/black-and-grey-realism-san-jose-santa-ana/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://denisulkotattoo.com/guides/es/black-and-grey-realism-san-jose-santa-ana/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://denisulkotattoo.com/guides/black-and-grey-realism-san-jose-santa-ana/" />
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://denisulkotattoo.com/guides/es/black-and-grey-realism-san-jose-santa-ana/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://denisulkotattoo.com/guides/es/black-and-grey-realism-san-jose-santa-ana/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://denisulkotattoo.com/guides/black-and-grey-realism-san-jose-santa-ana/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Guide 3: Tattoo Before Flight Out of SJO Airport -->
+  <url>
+    <loc>https://denisulkotattoo.com/guides/tattoo-before-flight-sjo-airport/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://denisulkotattoo.com/guides/tattoo-before-flight-sjo-airport/" />
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://denisulkotattoo.com/guides/es/tattoo-before-flight-sjo-airport/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://denisulkotattoo.com/guides/es/tattoo-before-flight-sjo-airport/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://denisulkotattoo.com/guides/tattoo-before-flight-sjo-airport/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://denisulkotattoo.com/guides/es/tattoo-before-flight-sjo-airport/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://denisulkotattoo.com/guides/tattoo-before-flight-sjo-airport/" />
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://denisulkotattoo.com/guides/es/tattoo-before-flight-sjo-airport/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://denisulkotattoo.com/guides/es/tattoo-before-flight-sjo-airport/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://denisulkotattoo.com/guides/tattoo-before-flight-sjo-airport/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Guide 4: Tattoo Aftercare in Costa Rica Tropical Climate -->
+  <url>
+    <loc>https://denisulkotattoo.com/guides/tattoo-aftercare-costa-rica-tropical-climate/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://denisulkotattoo.com/guides/tattoo-aftercare-costa-rica-tropical-climate/" />
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://denisulkotattoo.com/guides/es/tattoo-aftercare-costa-rica-tropical-climate/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://denisulkotattoo.com/guides/es/tattoo-aftercare-costa-rica-tropical-climate/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://denisulkotattoo.com/guides/tattoo-aftercare-costa-rica-tropical-climate/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://denisulkotattoo.com/guides/es/tattoo-aftercare-costa-rica-tropical-climate/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://denisulkotattoo.com/guides/tattoo-aftercare-costa-rica-tropical-climate/" />
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://denisulkotattoo.com/guides/es/tattoo-aftercare-costa-rica-tropical-climate/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://denisulkotattoo.com/guides/es/tattoo-aftercare-costa-rica-tropical-climate/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://denisulkotattoo.com/guides/tattoo-aftercare-costa-rica-tropical-climate/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Guide 5: Custom Tattoo Pricing in Costa Rica -->
+  <url>
+    <loc>https://denisulkotattoo.com/guides/custom-tattoo-pricing-costa-rica/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://denisulkotattoo.com/guides/custom-tattoo-pricing-costa-rica/" />
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://denisulkotattoo.com/guides/es/custom-tattoo-pricing-costa-rica/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://denisulkotattoo.com/guides/es/custom-tattoo-pricing-costa-rica/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://denisulkotattoo.com/guides/custom-tattoo-pricing-costa-rica/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://denisulkotattoo.com/guides/es/custom-tattoo-pricing-costa-rica/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://denisulkotattoo.com/guides/custom-tattoo-pricing-costa-rica/" />
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://denisulkotattoo.com/guides/es/custom-tattoo-pricing-costa-rica/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://denisulkotattoo.com/guides/es/custom-tattoo-pricing-costa-rica/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://denisulkotattoo.com/guides/custom-tattoo-pricing-costa-rica/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- Guide 6: Santa Ana & Escazu vs. Beach Towns -->
+  <url>
+    <loc>https://denisulkotattoo.com/guides/santa-ana-escazu-vs-beach-towns-tattoos/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://denisulkotattoo.com/guides/santa-ana-escazu-vs-beach-towns-tattoos/" />
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://denisulkotattoo.com/guides/es/santa-ana-escazu-vs-beach-towns-tattoos/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://denisulkotattoo.com/guides/es/santa-ana-escazu-vs-beach-towns-tattoos/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://denisulkotattoo.com/guides/santa-ana-escazu-vs-beach-towns-tattoos/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://denisulkotattoo.com/guides/es/santa-ana-escazu-vs-beach-towns-tattoos/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://denisulkotattoo.com/guides/santa-ana-escazu-vs-beach-towns-tattoos/" />
+    <xhtml:link rel="alternate" hreflang="es-CR" href="https://denisulkotattoo.com/guides/es/santa-ana-escazu-vs-beach-towns-tattoos/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://denisulkotattoo.com/guides/es/santa-ana-escazu-vs-beach-towns-tattoos/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://denisulkotattoo.com/guides/santa-ana-escazu-vs-beach-towns-tattoos/" />
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+</urlset>
