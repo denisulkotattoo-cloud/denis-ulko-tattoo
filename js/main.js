@@ -1,22 +1,31 @@
 const dict = {
   "en": {
+    "captionVirginMary": "Black & grey · Virgin Mary",
+    "captionPeakyBlinders": "Black & grey · Portrait",
+    "captionBobMarley": "Black & grey · Portrait",
     "captionTattooMachine": "Black & grey · Tattoo machine",
     "navWork": "Gallery",
     "navProcess": "Process",
     "navAbout": "My Story",
+    "navGuides": "Guides",
     "navBook": "Book",
     "heroEyebrow": "Santa Ana · Costa Rica",
     "heroTitle": "Your story.\nIn realism.",
     "heroLead": "Custom portraits, black & grey and color realism by Denis Ulko in Santa Ana, Costa Rica. Let’s turn your references into a tattoo that feels like you.",
+    "heroRating": "5.0 on Google · 27 reviews",
     "ctaBook": "Book on WhatsApp",
     "ctaWork": "See the gallery",
+    "waFloat": "WhatsApp",
     "metaStyle": "Black & grey / Color / Other",
     "metaAge": "18+ · Sterile protocol",
     "workTitle": "Gallery",
     "filterAll": "All",
     "filterBg": "Black & grey",
     "filterColor": "Color",
+    "filterPortraits": "Portraits",
     "filterOther": "Other",
+    "lbAsk": "Ask about a similar piece",
+    "lbWaPrefix": "Hi Denis, I saw this piece in your gallery and would like to discuss something similar: ",
     "processTitle": "How booking works",
     "step1k": "01",
     "step1t": "Send the idea",
@@ -31,6 +40,29 @@ const dict = {
     "step4t": "The session",
     "step4d": "Santa Ana. Sterile single-use setup. Aftercare is explained before you leave.",
     "depositNote": "The deposit is ₡25,000. It is not refundable. The appointment can be moved once if you write at least 3 days ahead. 18+ only.",
+    "reviewsKicker": "Google Maps · Santa Ana",
+    "reviewsTitle": "Client reviews",
+    "reviewsSummary": "5.0 · 27 Google reviews",
+    "reviewsAll": "Read all 27 reviews on Google Maps",
+    "revTag1": "6 tattoos & cover-up",
+    "revTag2": "Healed years later",
+    "revTag3": "Custom realism",
+    "revTag4": "Multiple projects · Sleeve",
+    "revTag5": "Black & grey realism",
+    "revTag6": "Verified client",
+    "guidesKicker": "Planning your tattoo",
+    "guidesTitle": "Costa Rica tattoo guides",
+    "guidesAll": "Explore all 6 guides",
+    "guide1Tag": "Hygiene",
+    "guide1Title": "Hygiene standards & red flags in Costa Rica",
+    "guide1Desc": "What sterile single-use protocols look like—and what to check before sitting in the chair.",
+    "guide2Tag": "Pricing",
+    "guide2Title": "Custom tattoo pricing in Costa Rica",
+    "guide2Desc": "How realism sessions, size, placement, and cover-ups are priced in Santa Ana.",
+    "guide3Tag": "Aftercare",
+    "guide3Title": "Healing a tattoo in Costa Rica’s tropical climate",
+    "guide3Desc": "Sun, ocean, humidity, and timing your session before flying out of SJO Airport.",
+    "guideRead": "Read guide",
     "aboutTitle": "Santa Ana",
     "about1": "I’m Denis, a biologist and tattoo artist based in Santa Ana. I work mainly in realism and portraits, in black & grey and color. Every piece starts with a conversation.",
     "about1b": "18+ only. Booking through WhatsApp, Instagram or email.",
@@ -38,7 +70,29 @@ const dict = {
     "storyLink": "Read my story",
     "processLink": "How I work: sterility and aftercare",
     "bookTitle": "Reserve a date",
-    "bookLead": "Write on WhatsApp with your idea, references, placement and size. Instagram DM and email work too.",
+    "bookLead": "Fill in a few quick details below—or write directly on WhatsApp, Instagram DM or email.",
+    "bfPlaceLabel": "Placement",
+    "bfPlacePh": "e.g. Forearm, calf, sleeve",
+    "bfSizeLabel": "Approx. size",
+    "bfSizeOpt0": "Select size",
+    "bfSizeOpt1": "Small (up to 10 cm)",
+    "bfSizeOpt2": "Medium (15–25 cm)",
+    "bfSizeOpt3": "Large / Half sleeve",
+    "bfSizeOpt4": "Full sleeve / Back",
+    "bfStyleLabel": "Style",
+    "bfStyleOpt0": "Black & grey realism",
+    "bfStyleOpt1": "Color realism",
+    "bfStyleOpt2": "Portrait",
+    "bfStyleOpt3": "Cover-up",
+    "bfStyleOpt4": "Other",
+    "bfIdeaLabel": "Idea (optional)",
+    "bfIdeaPh": "Brief description or subject",
+    "bfHint": "Pre-fills your WhatsApp message automatically.",
+    "bfIntro": "Hi Denis, I’d like to book a tattoo in Santa Ana.",
+    "bfMsgPlace": "Placement",
+    "bfMsgSize": "Size",
+    "bfMsgStyle": "Style",
+    "bfMsgIdea": "Idea",
     "ctaIg": "Instagram DM",
     "ctaEmail": "Email",
     "locLabel": "Santa Ana · Open in Maps",
@@ -115,29 +169,37 @@ const dict = {
     "caption111": "Color · Realism",
     "caption112": "Black & grey · Portrait",
     "caption113": "Black & grey · Portrait",
-    "caption114": "Black & grey · Portrait",
     "caption115": "Black & grey · Neck",
     "caption116": "Black & grey · Angel",
     "caption117": "Other · Ornamental"
   },
   "es": {
+    "captionVirginMary": "Negro y gris · Virgen María",
+    "captionPeakyBlinders": "Negro y gris · Retrato",
+    "captionBobMarley": "Negro y gris · Retrato",
     "captionTattooMachine": "Negro y gris · Máquina de tatuar",
     "navWork": "Galería",
     "navProcess": "Proceso",
     "navAbout": "Mi historia",
+    "navGuides": "Guías",
     "navBook": "Reserva",
     "heroEyebrow": "Santa Ana · Costa Rica",
     "heroTitle": "Tu historia.\nEn realismo.",
     "heroLead": "Retratos personalizados y realismo en negro y gris o a color con Denis Ulko en Santa Ana, Costa Rica. Transformemos tus referencias en un tatuaje que te represente.",
+    "heroRating": "5.0 en Google · 27 reseñas",
     "ctaBook": "Reservar por WhatsApp",
     "ctaWork": "Ver la galería",
+    "waFloat": "WhatsApp",
     "metaStyle": "B/N / Color / Otros",
     "metaAge": "18+ · Protocolo estéril",
     "workTitle": "Galería",
     "filterAll": "Todo",
-    "filterBg": "Blanco y negro",
+    "filterBg": "Negro y gris",
     "filterColor": "Color",
+    "filterPortraits": "Retratos",
     "filterOther": "Otros",
+    "lbAsk": "Consultar por una pieza similar",
+    "lbWaPrefix": "Hola Denis, vi esta pieza en tu galería y me gustaría consultar por algo similar: ",
     "processTitle": "Cómo se reserva",
     "step1k": "01",
     "step1t": "Envía la idea",
@@ -152,14 +214,59 @@ const dict = {
     "step4t": "La sesión",
     "step4d": "Santa Ana. Material de un solo uso. El cuidado posterior se explica antes de irte.",
     "depositNote": "El depósito es de ₡25 000. No se devuelve. La cita se puede mover una vez si avisas con al menos 3 días. Solo 18+.",
+    "reviewsKicker": "Google Maps · Santa Ana",
+    "reviewsTitle": "Reseñas de clientes",
+    "reviewsSummary": "5.0 · 27 reseñas en Google",
+    "reviewsAll": "Ver las 27 reseñas en Google Maps",
+    "revTag1": "6 tatuajes y cobertura",
+    "revTag2": "Sanado tras años",
+    "revTag3": "Realismo personalizado",
+    "revTag4": "Varios proyectos · Manga",
+    "revTag5": "Realismo negro y gris",
+    "revTag6": "Cliente verificado",
+    "guidesKicker": "Planifica tu tatuaje",
+    "guidesTitle": "Guías de tatuaje en Costa Rica",
+    "guidesAll": "Ver las 6 guías",
+    "guide1Tag": "Higiene",
+    "guide1Title": "Estándares de higiene y señales de alerta en Costa Rica",
+    "guide1Desc": "Cómo funciona un protocolo estéril de un solo uso y qué verificar antes de sentarte en la camilla.",
+    "guide2Tag": "Precios",
+    "guide2Title": "Precios de tatuajes personalizados en Costa Rica",
+    "guide2Desc": "Cómo se calculan las sesiones de realismo, tamaño, zona y coberturas en Santa Ana.",
+    "guide3Tag": "Cuidados",
+    "guide3Title": "Cuidar un tatuaje en el clima tropical de Costa Rica",
+    "guide3Desc": "Sol, mar, humedad y cómo planificar tu cita antes de volar desde el aeropuerto SJO.",
+    "guideRead": "Leer guía",
     "aboutTitle": "Santa Ana",
     "about1": "Soy Denis, biólogo y tatuador en Santa Ana. Me dedico principalmente al realismo y los retratos, en negro y gris o a color. Cada pieza empieza con una conversación.",
     "about1b": "Solo 18+. Reserva por WhatsApp, Instagram o correo.",
-    "about2": "Contame qué significa esta pieza para vos. Juntos definimos las referencias, la zona y el tamaño.",
+    "about2": "Cuéntame qué significa esta pieza para ti. Juntos definimos las referencias, la zona y el tamaño.",
     "storyLink": "Leer mi historia",
     "processLink": "Cómo trabajo: esterilidad y cuidado",
     "bookTitle": "Reserva una fecha",
-    "bookLead": "Escribe por WhatsApp con la idea, referencias, zona y tamaño. También Instagram DM y correo.",
+    "bookLead": "Completa estos datos rápidos o escribe directamente por WhatsApp, Instagram DM o correo.",
+    "bfPlaceLabel": "Zona del cuerpo",
+    "bfPlacePh": "ej. Antebrazo, pierna, manga",
+    "bfSizeLabel": "Tamaño aprox.",
+    "bfSizeOpt0": "Elegir tamaño",
+    "bfSizeOpt1": "Pequeño (hasta 10 cm)",
+    "bfSizeOpt2": "Mediano (15–25 cm)",
+    "bfSizeOpt3": "Grande / Media manga",
+    "bfSizeOpt4": "Manga completa / Espalda",
+    "bfStyleLabel": "Estilo",
+    "bfStyleOpt0": "Realismo negro y gris",
+    "bfStyleOpt1": "Realismo a color",
+    "bfStyleOpt2": "Retrato",
+    "bfStyleOpt3": "Cobertura (Cover-up)",
+    "bfStyleOpt4": "Otro",
+    "bfIdeaLabel": "Idea (opcional)",
+    "bfIdeaPh": "Breve descripción o tema",
+    "bfHint": "Rellena tu mensaje de WhatsApp automáticamente.",
+    "bfIntro": "Hola Denis, quiero reservar un tatuaje en Santa Ana.",
+    "bfMsgPlace": "Zona",
+    "bfMsgSize": "Tamaño",
+    "bfMsgStyle": "Estilo",
+    "bfMsgIdea": "Idea",
     "ctaIg": "Instagram DM",
     "ctaEmail": "Correo",
     "locLabel": "Santa Ana · Abrir en Maps",
@@ -177,7 +284,7 @@ const dict = {
     "procLead": "Una sesión cuidada, desde la preparación del espacio hasta las indicaciones de cuidado posterior. Mi formación en biología está presente en la atención que dedico a cada cita.",
     "procH2a": "Cómo se prepara el puesto",
     "procP1": "Antes de cada sesión preparo el espacio con barreras protectoras y materiales de un solo uso. Los materiales limpios y usados se mantienen separados durante toda la cita.",
-    "procP2": "Podés preguntar sobre la preparación en cualquier momento. Te explico los materiales, cómo será la sesión y qué esperar después.",
+    "procP2": "Puedes preguntar sobre la preparación en cualquier momento. Te explico los materiales, cómo será la sesión y qué esperar después.",
     "procP3": "Uso cartuchos profesionales de un solo uso de Emalla. La máquina va con grip estéril. Los guantes cambian cuando cambia la tarea.",
     "procSurface": "Las superficies se tratan con CrystalusionPlus – Active Bacteria Protection: una nano capa de vidrio líquido que deja una película antimicrobiana entre sesiones. Sitio oficial: crystalusionplus.com",
     "procSurfaceHtml": "Las superficies se tratan con <a href=\"https://crystalusionplus.com/\" target=\"_blank\" rel=\"noopener\">CrystalusionPlus Active Bacteria Protection</a>, un recubrimiento nano de vidrio líquido que deja una película antimicrobiana en la mesa entre clientes.",
@@ -236,7 +343,6 @@ const dict = {
     "caption111": "Color · Realismo",
     "caption112": "Negro y gris · Retrato",
     "caption113": "Negro y gris · Retrato",
-    "caption114": "Negro y gris · Retrato",
     "caption115": "Negro y gris · Cuello",
     "caption116": "Negro y gris · Ángel",
     "caption117": "Otros · Ornamental"
@@ -244,9 +350,44 @@ const dict = {
 };
 
 const waNumber = "50664303209";
+let currentLang = "en";
+
+function trackEvent(name, props) {
+  if (typeof window.gtag === "function") window.gtag("event", name, props || {});
+  if (typeof window.plausible === "function") window.plausible(name, { props: props || {} });
+}
+
+function updateBookingWaLink() {
+  const form = document.querySelector("[data-booking-form]");
+  const btn = document.querySelector("[data-wa-booking]");
+  if (!form || !btn) return;
+  const t = dict[currentLang];
+  const place = form.querySelector("#bf-placement")?.value.trim() || "";
+  const sizeSel = form.querySelector("#bf-size");
+  const size = sizeSel && sizeSel.value ? sizeSel.options[sizeSel.selectedIndex].textContent.trim() : "";
+  const styleSel = form.querySelector("#bf-style");
+  const style = styleSel && styleSel.value ? styleSel.options[styleSel.selectedIndex].textContent.trim() : "";
+  const idea = form.querySelector("#bf-idea")?.value.trim() || "";
+
+  let msg;
+  if (!place && !size && !idea) {
+    msg = style ? `${t.bfIntro} ${t.bfMsgStyle}: ${style}.` : t.waText;
+  } else {
+    const parts = [t.bfIntro];
+    if (place) parts.push(`${t.bfMsgPlace}: ${place}.`);
+    if (size) parts.push(`${t.bfMsgSize}: ${size}.`);
+    if (style) parts.push(`${t.bfMsgStyle}: ${style}.`);
+    if (idea) parts.push(`${t.bfMsgIdea}: ${idea}.`);
+    msg = parts.join(" ");
+  }
+  btn.href = `https://wa.me/${waNumber}?text=${encodeURIComponent(msg)}`;
+}
+
+let refreshLightboxMeta = () => {};
 
 function applyLang(lang) {
   lang = Object.hasOwn(dict, lang) ? lang : "en";
+  currentLang = lang;
   const t = dict[lang];
   document.documentElement.lang = lang;
   document.querySelectorAll("[data-i]").forEach((el) => {
@@ -258,6 +399,10 @@ function applyLang(lang) {
       el.textContent = t[key];
     }
   });
+  document.querySelectorAll("[data-i-placeholder]").forEach((el) => {
+    const key = el.getAttribute("data-i-placeholder");
+    if (t[key]) el.setAttribute("placeholder", t[key]);
+  });
   document.querySelectorAll(".lang button").forEach((b) => {
     b.classList.toggle("is-on", b.dataset.lang === lang);
   });
@@ -265,15 +410,34 @@ function applyLang(lang) {
   document.querySelectorAll("[data-wa]").forEach((a) => {
     a.href = `https://wa.me/${waNumber}?text=${msg}`;
   });
+  document.querySelectorAll("[data-guides-link]").forEach((a) => {
+    const slug = a.dataset.guideSlug || "";
+    a.href = (lang === "es" ? "guides/es/" : "guides/") + slug;
+  });
   document.querySelectorAll('[data-i-aria]').forEach(el => el.setAttribute('aria-label', t[el.dataset.iAria]));
   document.querySelectorAll('.lang button').forEach(el => el.setAttribute('aria-pressed', String(el.dataset.lang === lang)));
+  updateBookingWaLink();
+  refreshLightboxMeta();
   try { localStorage.setItem('du-lang', lang); } catch {}
-
 }
 
 document.querySelectorAll(".lang button").forEach((b) => {
-  b.addEventListener("click", () => applyLang(b.dataset.lang));
+  b.addEventListener("click", () => {
+    applyLang(b.dataset.lang);
+    trackEvent("language_switch", { lang: b.dataset.lang });
+  });
 });
+
+document.querySelectorAll("[data-wa], [data-wa-booking]").forEach((a) => {
+  a.addEventListener("click", () => trackEvent("whatsapp_click", { lang: currentLang }));
+});
+
+const bookingForm = document.querySelector("[data-booking-form]");
+if (bookingForm) {
+  bookingForm.addEventListener("input", updateBookingWaLink);
+  bookingForm.addEventListener("change", updateBookingWaLink);
+}
+
 let savedLang;
 try { savedLang = localStorage.getItem('du-lang'); } catch {}
 applyLang(savedLang || (navigator.language.toLowerCase().startsWith('es') ? 'es' : 'en'));
@@ -291,8 +455,18 @@ const cards = [...document.querySelectorAll('.grid .card')];
 const more = document.querySelector('.gallery-more');
 let activeFilter = 'all';
 let visibleLimit = 12;
+
+function getMatchingCards() {
+  return cards.filter(card => {
+    if (activeFilter === 'all') return true;
+    if (card.dataset.cat === activeFilter) return true;
+    const tags = (card.dataset.tags || '').split(/\s+/).filter(Boolean);
+    return tags.includes(activeFilter);
+  });
+}
+
 function renderGallery() {
-  const matching = cards.filter(card => activeFilter === 'all' || card.dataset.cat === activeFilter);
+  const matching = getMatchingCards();
   cards.forEach(card => card.classList.toggle('is-hidden', !matching.includes(card) || matching.indexOf(card) >= visibleLimit));
   if (more) more.hidden = matching.length <= visibleLimit;
   document.querySelectorAll('.filter').forEach(btn => {
@@ -303,9 +477,10 @@ function renderGallery() {
 }
 document.querySelectorAll('.filter').forEach(btn => btn.addEventListener('click', () => {
   activeFilter = btn.dataset.filter; visibleLimit = 12; renderGallery();
+  trackEvent("gallery_filter", { filter: activeFilter });
 }));
 if (more) more.addEventListener('click', () => {
-  const matching = cards.filter(card => activeFilter === 'all' || card.dataset.cat === activeFilter);
+  const matching = getMatchingCards();
   const firstNew = matching[visibleLimit];
   visibleLimit += 12; renderGallery();
   firstNew?.focus({preventScroll:true});
@@ -315,17 +490,92 @@ renderGallery();
 const lb = document.querySelector('.lb');
 if (lb) {
   const lbImg = lb.querySelector('img');
+  const lbStage = lb.querySelector('.lb-stage');
   const close = lb.querySelector('.lb-close');
+  const prevBtn = lb.querySelector('.lb-prev');
+  const nextBtn = lb.querySelector('.lb-next');
+  const lbCount = lb.querySelector('.lb-count');
+  const lbCaption = lb.querySelector('.lb-caption');
+  const lbWa = lb.querySelector('.lb-wa');
   let opener;
+  let lbList = [];
+  let lbIndex = 0;
+
+  const showLbAt = (idx) => {
+    if (!lbList.length) return;
+    lbIndex = (idx + lbList.length) % lbList.length;
+    const card = lbList[lbIndex];
+    const img = card.querySelector('img');
+    const captionEl = card.querySelector('figcaption');
+    const captionText = captionEl ? captionEl.textContent.trim() : '';
+    lbImg.src = card.getAttribute('href');
+    lbImg.alt = img ? img.alt : '';
+    if (lbCount) lbCount.textContent = `${lbIndex + 1} / ${lbList.length}`;
+    if (lbCaption) lbCaption.textContent = captionText;
+    if (lbWa) {
+      const t = dict[currentLang];
+      const msg = `${t.lbWaPrefix}${captionText || img?.alt || ''}`;
+      lbWa.href = `https://wa.me/${waNumber}?text=${encodeURIComponent(msg)}`;
+    }
+    const single = lbList.length <= 1;
+    if (prevBtn) prevBtn.hidden = single;
+    if (nextBtn) nextBtn.hidden = single;
+    // Softly preload adjacent full-resolution image
+    if (!single) {
+      const nextCard = lbList[(lbIndex + 1) % lbList.length];
+      const preload = new Image();
+      preload.src = nextCard.getAttribute('href');
+    }
+  };
+
+  refreshLightboxMeta = () => {
+    if (lb.open && lbList.length) showLbAt(lbIndex);
+  };
+
   const closeLightbox = () => { lb.close(); };
+
   cards.forEach(card => card.addEventListener('click', e => {
-    e.preventDefault(); opener = card;
-    lbImg.src = card.getAttribute('href'); lbImg.alt = card.querySelector('img').alt;
-    lb.showModal(); document.body.classList.add('modal-open'); close.focus();
+    e.preventDefault();
+    opener = card;
+    lbList = getMatchingCards();
+    const startIdx = lbList.indexOf(card);
+    showLbAt(startIdx >= 0 ? startIdx : 0);
+    lb.showModal();
+    document.body.classList.add('modal-open');
+    close.focus();
   }));
+
+  if (prevBtn) prevBtn.addEventListener('click', () => showLbAt(lbIndex - 1));
+  if (nextBtn) nextBtn.addEventListener('click', () => showLbAt(lbIndex + 1));
+  if (lbWa) lbWa.addEventListener('click', () => trackEvent("whatsapp_click", { source: "lightbox", lang: currentLang }));
   close.addEventListener('click', closeLightbox);
-  lb.addEventListener('click', e => { if (e.target === lb) closeLightbox(); });
-  lb.addEventListener('close', () => { document.body.classList.remove('modal-open'); opener?.focus({preventScroll:true}); });
+  lb.addEventListener('click', e => { if (e.target === lb || e.target === lbStage) closeLightbox(); });
+  lb.addEventListener('keydown', e => {
+    if (e.key === 'ArrowLeft') { e.preventDefault(); showLbAt(lbIndex - 1); }
+    else if (e.key === 'ArrowRight') { e.preventDefault(); showLbAt(lbIndex + 1); }
+  });
+
+  let touchStartX = 0;
+  let touchStartY = 0;
+  lb.addEventListener('touchstart', e => {
+    if (e.touches.length !== 1) return;
+    touchStartX = e.touches[0].clientX;
+    touchStartY = e.touches[0].clientY;
+  }, { passive: true });
+  lb.addEventListener('touchend', e => {
+    if (!touchStartX || e.changedTouches.length !== 1) return;
+    const dx = e.changedTouches[0].clientX - touchStartX;
+    const dy = e.changedTouches[0].clientY - touchStartY;
+    touchStartX = 0;
+    if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy)) {
+      showLbAt(dx < 0 ? lbIndex + 1 : lbIndex - 1);
+    }
+  }, { passive: true });
+
+  lb.addEventListener('close', () => {
+    document.body.classList.remove('modal-open');
+    opener?.focus({preventScroll:true});
+  });
 }
 
 const slides = [...document.querySelectorAll(".slide")];
